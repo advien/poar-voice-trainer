@@ -58,7 +58,7 @@ export default async function AccountPage() {
       <section className="mt-8 rounded-xl border border-slate-200 bg-white p-5">
         <h2 className="font-semibold text-slate-900">Practice history</h2>
         <p className="mt-1 text-sm text-slate-500">
-          Yours alone. The open trial keeps nothing at all — see the{" "}
+          Yours alone. The open trial keeps none of this — see the{" "}
           <Link href="/privacy" className="text-brand underline">
             privacy notice
           </Link>

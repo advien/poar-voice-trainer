@@ -8,13 +8,13 @@
  * old consent is never mistaken for agreement to new terms.
  */
 
-export const POLICY_VERSION = "2026-09-30";
+export const POLICY_VERSION = "2026-11-28";
 
 export const CONTACT_EMAIL = "adsnufkin@gmail.com";
 
 /** Shown next to the consent checkbox, before the first recording. */
 export const CONSENT_SUMMARY =
-  "Your recording is sent to OpenAI to be transcribed and coached. Signed out, nothing is stored at all — no audio, no transcript, no result; it lives in this tab and ends with it. Signed in, your practice is saved and the transcript is deleted after two days.";
+  "Your recording is sent to OpenAI to be transcribed and coached. Signed out, none of your answer is stored — no audio, no transcript, no result; it lives in this tab and ends with it. Signed in, your practice is saved and the transcript is deleted after two days.";
 
 /** Shown once results are on screen. */
 export const RESULT_DISCLAIMER =
@@ -24,9 +24,12 @@ export const RESULT_DISCLAIMER =
 export const RESULT_SAVED =
   "Saved to your account. The coaching stays in your history; the transcript is deleted in two days.";
 
-/** The standing reminder shown once consent is given. */
+/**
+ * The standing reminder shown once consent is given. It is shown signed in and
+ * signed out alike, so it may only say what is true of both.
+ */
 export const CONSENT_STANDING =
-  "Recording goes to OpenAI · nothing is stored";
+  "Recording goes to OpenAI · audio is never kept";
 
 /** localStorage key holding the accepted policy version. */
 export const CONSENT_STORAGE_KEY = "vt_consent_version";

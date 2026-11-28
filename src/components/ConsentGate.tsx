@@ -11,7 +11,7 @@ import {
 
 /**
  * Asked once, before the first recording: the person is told where the audio
- * goes and that nothing is kept, and ticks the box.
+ * goes and what is kept with and without an account, and ticks the box.
  *
  * The browser remembers the accepted version so the question is not repeated;
  * the server keeps its own row (POST /api/consent) because local storage

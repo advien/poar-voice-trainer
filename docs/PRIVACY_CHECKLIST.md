@@ -102,6 +102,18 @@ results line and the full page cannot disagree with each other.
 - [ ] No analytics script in `src/app/layout.tsx`.
 - [ ] No third-party script tags anywhere: `grep -rn "<script" src`.
 
+### "No line promises that nothing is stored, unconditionally"
+
+- [ ] The trial still writes `free_usage` and `consent_log`, and an account
+      saves attempts, so any "nothing is stored/kept" must say of what:
+      `grep -rniE "keeps nothing at all|nothing is stored|nothing about you" src`
+      shows no unconditional claim.
+- [ ] Text shown both signed in and signed out (`CONSENT_STANDING`) is true of
+      both.
+- [ ] The free-attempt counter applies to anyone without the access code,
+      signed in or not: `consumeAttempt` in `src/lib/access.ts` does not look
+      at the session, and the notice must not say otherwise.
+
 ---
 
 ## When the policy changes

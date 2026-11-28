@@ -5,7 +5,7 @@ import { CONTACT_EMAIL, POLICY_VERSION } from "@/lib/privacy";
 export const metadata: Metadata = {
   title: "Privacy — POAR Voice Trainer",
   description:
-    "What happens to your recording, what is stored (almost nothing), who processes it, and how to reach us.",
+    "What happens to your recording, what is stored with and without an account, who processes it, and how to reach us.",
 };
 
 /**
@@ -29,9 +29,10 @@ export default function PrivacyPage() {
           <p className="mt-2 leading-relaxed">
             You record an answer. It goes to OpenAI, comes back as text, and a
             model coaches it. Signed out, you read the result and it
-            disappears — no account, no history, nothing about you kept.
-            Signed in, the coaching is saved and the transcript is deleted
-            after two days.
+            disappears — no account, no history, nothing of your answer kept;
+            only the records listed under &quot;What is stored&quot;. Signed
+            in, the coaching is saved and the transcript is deleted after two
+            days.
           </p>
         </section>
 
@@ -51,8 +52,10 @@ export default function PrivacyPage() {
           <p className="mt-3 leading-relaxed">
             The audio is not written to any database here and is not kept after
             the request. The transcript, the coaching and the levels are sent
-            back to your browser and held in the page while it is open. Close
-            the tab and they are gone.
+            back to your browser and held in the page while it is open. Signed
+            out, that is the only copy: close the tab and they are gone. Signed
+            in, they are also saved to your account, as described under
+            &quot;Accounts&quot;.
           </p>
         </section>
 
@@ -111,7 +114,7 @@ export default function PrivacyPage() {
           </h2>
           <ul className="mt-2 list-disc space-y-2 pl-5 leading-relaxed">
             <li>
-              <strong>OpenAI</strong> — transcription and scoring, as described
+              <strong>OpenAI</strong> — transcription and coaching, as described
               above.
             </li>
             <li>
@@ -120,8 +123,10 @@ export default function PrivacyPage() {
               serve and protect the site.
             </li>
             <li>
-              <strong>Supabase</strong> — the database holding the two counters
-              above, and the question bank.
+              <strong>Supabase</strong> — the database and sign-in service. It
+              holds the records listed under &quot;What is stored&quot;, the
+              question bank and its checklists and, for accounts, the email
+              address, the sign-in records and the saved practice history.
             </li>
           </ul>
         </section>
@@ -129,10 +134,11 @@ export default function PrivacyPage() {
         <section>
           <h2 className="text-lg font-semibold text-slate-900">Your rights</h2>
           <p className="mt-2 leading-relaxed">
-            There is nothing here that identifies you, so there is usually
-            nothing to hand over or erase. If you believe otherwise, or want the
-            attempt counter and consent record tied to your connection removed,
-            write to{" "}
+            Without an account, nothing kept here names you, so there is usually
+            nothing to hand over or erase. With one, your email address and
+            practice history are tied to you. To ask what is held, to have it
+            deleted, or to have the attempt counter and consent record tied to
+            your connection removed, write to{" "}
             <a
               className="text-brand underline"
               href={`mailto:${CONTACT_EMAIL}?subject=Privacy%20request`}
@@ -156,7 +162,8 @@ export default function PrivacyPage() {
           <p className="mt-3 leading-relaxed">
             <strong>Signed in, your practice is saved — some of it briefly.</strong>{" "}
             Everything below applies only while you are signed in. The open
-            trial, described above, still keeps nothing at all.
+            trial keeps none of your answer; what it does record is listed under
+            &quot;What is stored&quot;.
           </p>
 
           <ul className="mt-3 list-disc space-y-2 pl-5 leading-relaxed">
